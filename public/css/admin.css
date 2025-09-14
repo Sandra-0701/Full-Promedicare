@@ -1,0 +1,39 @@
+.sidebar {
+    transition: all 0.3s ease;
+}
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%);
+        position: absolute;
+        z-index: 50;
+        height: 100vh;
+    }
+    .sidebar.active {
+        transform: translateX(0);
+    }
+}
+.toggle-checkbox:checked {
+    right: 0;
+    border-color: #03a89c;
+}
+.toggle-checkbox:checked + .toggle-label {
+    background-color: #03a89c;
+}
+
+/* Modal styles */
+.modal {
+    transition: opacity 0.25s ease;
+}
+.modal-active {
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+.image-preview {
+    max-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #d1d5db;
+    border-radius: 0.375rem;
+    overflow: hidden;
+}
